@@ -48,8 +48,6 @@ Exploring AI-assisted data engineering workflows
 Documenting my journey from Data Engineering leadership toward AI Architecture — one project at a time
 📌 Pinned Projects
 
-(Update these links as you publish each repo)
-
 🔧 databricks-data-quality-pipeline — Automated DQ framework inspired by IceDQ rule-engine patterns
 🏗️ databricks-medallion-architecture-demo — Bronze/Silver/Gold Delta Lakehouse reference build
 🤖 llm-powered-etl-debugger — Using LLMs to accelerate pipeline debugging and documentation
