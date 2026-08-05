@@ -5,9 +5,12 @@ Data Engineering Leader | Azure & Databricks Architect | Building toward AI Arch
 
 🧭 About Me
 
-I'm a Data Engineering leader with 21+ years of experience architecting and delivering enterprise-scale data platforms across FMCG, Banking, Insurance, Pharma, Telecom, and Public Sector domains. I currently lead the Supply Chain Data ecosystem at PepsiCo, driving solution architecture and delivery for global data initiatives on Azure and Databricks.
+I build the data platforms that power enterprise AI.
 
-I'm now expanding from data platform architecture into AI-driven engineering — using LLMs and modern AI tooling to accelerate data quality, pipeline development, and analytics, with the goal of growing into an AI Architect / AI Engineer role.
+With 21+ years of experience across FMCG, Banking, Insurance, Pharma, Telecom, and Public Sector industries, I specialize in architecting modern cloud data platforms on Azure and Databricks. As **Deputy Director – Data Engineering & Platform at PepsiCo**, I lead global Supply Chain data initiatives, transforming complex business challenges into scalable, governed, and high-performance data solutions.
+
+Today, my focus is on the next evolution of data engineering—combining Generative AI, LLMs, AI-powered engineering, and intelligent automation to redefine how data platforms are built and operated. My mission is to bridge the gap between enterprise data architecture and AI, progressing toward an **AI Architect** role that delivers business impact through intelligent systems.
+
 
 🛠️ Core Skills
 
