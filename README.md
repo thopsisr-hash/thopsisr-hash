@@ -1,6 +1,6 @@
 Hi, I'm Sree Hari Thopsi 👋
 
-Deputy Director – Data Engineering & Platform @ PepsiCo
+Deputy Director – Data Engineering & Platform @ PepsiCo,
 Data Engineering Leader | Azure & Databricks Architect | Building toward AI Architecture
 
 🧭 About Me
