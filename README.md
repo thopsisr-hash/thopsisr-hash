@@ -49,7 +49,7 @@ Clients I've delivered for include UBS, JPMC, Direct Line Group Insurance (UK), 
 🚀 What I'm Working On
 Building hands-on Databricks + data quality projects (see pinned repos below)
 Exploring AI-assisted data engineering workflows
-Documenting my journey from Data Engineering leadership toward AI Architecture — one project at a time
+Documenting my journey from Data Engineering leadership toward AI Architecture 
 📌 Pinned Projects
 
 🔧 databricks-data-quality-pipeline — Automated DQ framework inspired by IceDQ rule-engine patterns
