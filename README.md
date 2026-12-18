@@ -1,169 +1,34 @@
-# Hi, I'm Sree Hari Thopsi 👋
+# Sree Hari Thopsi
 
-### Deputy Director – Data Engineering & Platform @ PepsiCo
+**Enterprise Data Architect & Engineering Leader**  
+Azure Databricks · Lakehouse Modernization · Supply Chain Data · AI-Assisted Engineering · GCC Leadership
 
-**Enterprise Data Engineering Leader | AI-Driven Data Architect**
+I have 20+ years of experience in enterprise data, from data warehousing to cloud platform architecture. Most recently, as Deputy Director at PepsiCo, I led 40+ engineers in its Global Capability Center (GCC) across global data modernization programs.
 
----
+## Selected work at PepsiCo
 
-## 🧭 About Me
+- **Supply Chain and Supplier data.** Owned the Supplier data domain and helped scale global Supply Chain delivery to approximately 1,500 production pipelines on Azure Databricks.
+- **Teradata modernization.** Led a workstream that re-engineered approximately 850 active workflows for Azure Databricks and Azure Data Lake Storage (ADLS). Used IceDQ for source-to-target reconciliation before cutover.
+- **Enterprise master data.** Helped design DDH Next Gen, consolidating governed Vendor, Material, and Product data on ADLS Gen2 for reuse by downstream teams.
+- **AI-assisted engineering.** Introduced workflow and PySpark generation with Pepflow and used Copilot agents to generate mappings, validation rules, and unit tests.
 
-I build the data platforms that power enterprise AI.
+## Core skills
 
-With **21+ years of experience** across FMCG, Banking, Insurance, Pharma, Telecom, and Public Sector industries, I specialize in architecting and delivering enterprise-scale cloud data platforms on **Microsoft Azure** and **Databricks**.
+Enterprise data architecture, Azure Databricks, Delta Lake, PySpark, SQL, ADLS Gen2, Azure Data Factory, data modeling, data governance, IceDQ, and engineering leadership.
 
-Currently, I lead global Supply Chain data initiatives, transforming complex business challenges into trusted, scalable, and high-performance data solutions.
+## PepsiCo career progression
 
-Today, my focus extends beyond traditional data engineering. I'm integrating **Generative AI, LLMs, AI-assisted development, and intelligent automation** into modern data platforms to accelerate engineering productivity, improve data quality, and enable AI-ready enterprise architectures.
+| Role | Dates |
+| --- | --- |
+| Deputy Director | December 2023 – November 2026 |
+| Architect–EDW | September 2019 – November 2023 |
 
----
+Earlier roles included technical architecture and data engineering at OTSI, Hexaware, IBM, Ness Technologies, Tech Mahindra, and Wipro.
 
-## 🚀 What I Build
+## Portfolio in progress
 
-* Enterprise Data Platforms
-* Lakehouse Architectures
-* AI-Ready Data Foundations
-* Intelligent Data Quality Frameworks
-* AI-Assisted Data Engineering Solutions
-* Modern Cloud Data Platforms
+**SupplyChain360** is a planned portfolio project for a governed supplier data platform. I’m developing the design around Azure Databricks, a Bronze/Silver/Gold lakehouse, and automated data quality checks. I’m also exploring how retrieval-augmented generation (RAG) and agentic workflows can support data engineering.
 
----
+## Connect
 
-## 🛠️ Core Capabilities
-
-### Enterprise Data Strategy & Architecture
-
-* Enterprise Data Strategy
-* Solution Architecture
-* Lakehouse Architecture
-* Data Platform Strategy
-* Data Modeling
-* Data Integration Architecture
-* Data Governance
-* Data Security
-* CI/CD for Data Engineering
-
-### Cloud Data Platforms
-
-* Microsoft Azure
-* Azure Databricks
-* Azure Data Factory (ADF)
-* Azure Data Lake Storage (ADLS Gen2)
-* Delta Lake
-* Microsoft Fabric *(Working Knowledge)*
-* Google Cloud Platform *(Working Knowledge)*
-
-### Modern Data Engineering
-
-* Enterprise Data Engineering
-* Data Platform Modernization
-* Lakehouse Implementation
-* Legacy Data Warehouse Modernization
-* ETL/ELT Engineering
-* Scalable Data Pipelines
-* Apache Spark
-* PySpark
-* Workflow Orchestration
-
-### AI-Driven Data Engineering
-
-* Generative AI
-* LLM-powered Data Engineering
-* AI-Assisted Development
-* Intelligent Data Quality Automation
-* AI-Enhanced Analytics
-* Retrieval-Augmented Generation (RAG)
-* Prompt Engineering
-* AI Engineering Workflows
-
-### Data Management & Governance
-
-* Metadata Management
-* Data Cataloging
-* Data Lineage
-* Data Quality Engineering
-* Master Data Management (MDM)
-* SQL
-* Oracle
-* Teradata
-
-### Programming & Engineering
-
-* Python
-* PySpark
-* SQL
-* PL/SQL
-* Shell Scripting
-* Git
-* Engineering Automation
-
-### Leadership & Delivery
-
-* Technology Leadership
-* Global Delivery
-* Engineering Excellence
-* Cross-functional Collaboration
-* Stakeholder Management
-* Technical Mentoring
-* Agile Delivery
-* Strategic Planning
-
----
-
-## 💼 Professional Journey
-
-* **PepsiCo** — Deputy Director, Data Engineering & Platform *(2019–Present)*
-* **OTSI** — Senior Technical Architect
-* **Hexaware Technologies** — Technical Architect
-* **IBM** — Data Specialist
-* Earlier roles with **Ness Technologies** and **Tech Mahindra**
-
----
-
-## 🌍 Industry Experience
-
-**FMCG • Banking • Insurance • Pharma • Telecom • Public Sector**
-
-Delivered enterprise data solutions for organizations including **PepsiCo, UBS, J.P. Morgan Chase, Direct Line Group (UK), Pfizer**, and the **Government of Andhra Pradesh**.
-
----
-
-## 🔬 Currently Exploring
-
-* Generative AI for Data Engineering
-* AI-Assisted Development
-* Agentic AI Workflows
-* Databricks AI
-* Intelligent Data Quality
-* AI-Ready Data Platforms
-* MCP (Model Context Protocol)
-
----
-
-## 🚀 Featured Projects
-
-🔧 **databricks-data-quality-pipeline**
-Automated data quality framework inspired by enterprise rule-engine patterns.
-
-🏗️ **databricks-medallion-architecture-demo**
-Reference implementation of the Bronze, Silver, and Gold Lakehouse architecture.
-
-🤖 **llm-powered-etl-debugger**
-Using Large Language Models (LLMs) to accelerate ETL debugging, troubleshooting, and documentation.
-
----
-
-## 💡 Engineering Philosophy
-
-> **Build once. Automate always. Design for scale. Govern by default. Enable AI through trusted data.**
-
----
-
-## 📫 Let's Connect
-
-* 💼 LinkedIn: https://linkedin.com/in/sreehari-thopsi-04b20111b
-* 📧 Email: [thopsisr@gmail.com](mailto:thopsisr@gmail.com)
-
----
-
-⭐ *Always learning. Always building. Always exploring the future of Data Engineering and AI.*
+[LinkedIn](https://www.linkedin.com/in/sreehari-thopsi-04b20111b/)
